@@ -1,0 +1,26 @@
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.pfx
+*.p12
+*.key
+*.tfstate
+*.tfstate.*
+
+# Terraform
+.terraform/
+.terraform.tfstate.lock.info
+
+# Azure authentication
+.azure/
+
+# Python
+__pycache__/
+.venv/
+
+# Editor and OS
+.vscode/
+.DS_Store
+Thumbs.db
